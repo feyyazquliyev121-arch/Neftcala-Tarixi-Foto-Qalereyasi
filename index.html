@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neftçala Tarixi Arxivi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <div class="menu-icon" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <nav id="sideMenu" class="side-nav">
+        <a href="javascript:void(0)" class="closebtn" onclick="toggleMenu()">&times;</a>
+        <a href="index.html">Əsas Səhifə</a>
+        <a href="mailto:fquliyev715@gmail.com">E-poçt</a>
+        <a href="https://maps.google.com" target="_blank">96PW+JV2 Neftçala</a>
+    </nav>
+     </div>
+    </div>
+</header>
+    <header>
+    <div class="header-content">
+        <img src="148925.png" alt="Neftçala Logosu" class="site-logo">
+        
+        <div class="header-text">
+            <h1>Neftçala Tarixi Foto Qalereyası</h1>
+            <p>Keçmişin izləri rəqəmsal yaddaşda</p>
+        </div>
+    </div>
+    </header>
+    <main class="gallery"> 
+
+        <div class="gallery-item">
+            <img src="H.Z.Tağıyev_adına_Bankə_Balıq_Kombinatının_inzibati_binası.jpg" alt="Köhnə Neftçala">
+            <div class="desc">Neftçala Bankə Balıq Kombinatı - 1841-1842</div>
+        </div>
+        <div class="gallery-item">
+            <img src="sekil2.jpg" alt="Neftçala küçələri">
+            <div class="desc">Mərkəzi Küçə - 1970-ci illər</div>
+        </div>
+        <div class="gallery-item">
+            <img src="sekil3.jpg" alt="Kür çayı">
+            <div class="desc">Kür Çayı sahilində gəzinti</div>
+        </div>
+      </main>
+
+    <div id="myModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Bankə Balıq Kombinatı</h2>
+            <p>Bankə Balıq Kombinatı təkcə Azərbaycanın deyil, bütün keçmiş SSRİ-nin ən qədim və böyük balıqçılıq müəssisələrindən biri hesab olunur.Kombinatın əsası 1841–1842-ci illərdə (bəzi mənbələrdə 1847) "Boji Promısel" adı ilə qoyulub.
+Müəssisənin inkişafında məşhur xeyriyyəçi Hacı Zeynalabdin Tağıyevin böyük rolu olub. O, vaxtilə kombinatı icarəyə götürərək burada müasir standartlara uyğun istehsalat qurmuşdur. Sonralar müəssisə onun adını daşıyıb (əvvəllər S.M. Kirov adına idi).
+Bankə qəsəbəsi dünyada öz qara kürüsü ilə məşhur olub. Hətta deyirlər ki, burada qablaşdırılan kürülər Stalin, Marqaret Tetçer və İndira Qandi kimi dünya liderlərinə xüsusi hədiyyə kimi göndərilirdi.
+1954-cü ildə konserv sexi, 1959-cu ildə isə balıq ununun istehsalı sexləri işə düşüb. Kombinatda 2000-ə yaxın işçi çalışırdı və məhsullar dünyanın müxtəlif ölkələrinə ixrac edilirdi.
+​Təəssüf ki, müstəqillik illərindən sonra kombinatın fəaliyyəti tədricən zəifləyib və 1996-cı ildə tamamilə dayanıb.
+​Abidə statusu: Kombinatın inzibati binası yerli əhəmiyyətli memarlıq abidəsi kimi qeydə alınıb.
+​Cari vəziyyət: Hazırda tarixi bina qəzalı vəziyyətdədir. Dam örtüyü və daxili infrastrukturu sıradan çıxdığı üçün məhv olmaq təhlükəsi ilə üz-üzədir....</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>2026 Neftçala Arxiv Layihəsi</p>
+    </footer>
+
+    <script>
+        var modal = document.getElementById("myModal");
+        var span = document.getElementsByClassName("close")[0];
+        
+        // Bu hissəyə diqqət: gallery-item klassını düzgün yazdığınızdan əmin olun
+        var items = document.getElementsByClassName("gallery-item");
+
+        for (let i = 0; i < items.length; i++) {
+            items[i].onclick = function() {
+                console.log("Şəkilə basıldı!"); // Yoxlamaq üçün
+                if(i === 0) { // Birinci şəkil (Bankə)
+                    modal.style.display = "block";
+                }
+            }
+        }
+
+        span.onclick = function() {
+            modal.style.display = "none";
+        }
+
+        window.onclick = function(event) {
+            if (event.target == modal) {
+                modal.style.display = "none";
+            }
+        }
+    </script>
+</body>
+</html>
